@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-10-01T09:29:56.065Z",
-    "contentHash": "700f3a34c84137491aa12b74b292de184c8d2866",
+    "generatedAt": "2026-11-01T09:50:10.504Z",
+    "contentHash": "45ca87800df00b123197032b48c1579af2623f58",
     "method": "Seed-kuraterte publiserte tall fra SSB/NIBIO (Landsskogtakseringen), FAO FRA 2020 og Global Carbon Project. Årlige verdier mellom takst-/rapporteringsår er lineært interpolert.",
     "seriesCount": 1110,
     "observationCount": 39062
