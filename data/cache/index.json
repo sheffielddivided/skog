@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-11-01T09:50:10.504Z",
-    "contentHash": "45ca87800df00b123197032b48c1579af2623f58",
+    "generatedAt": "2026-12-01T20:01:49.493Z",
+    "contentHash": "9525262d918fd37d73a05b1630598a43bc10bce2",
     "method": "Seed-kuraterte publiserte tall fra SSB/NIBIO (Landsskogtakseringen), FAO FRA 2020 og Global Carbon Project. Årlige verdier mellom takst-/rapporteringsår er lineært interpolert.",
-    "seriesCount": 1110,
-    "observationCount": 39062
+    "seriesCount": 1104,
+    "observationCount": 38845
   },
   "index": [
     {
@@ -6637,13 +6637,6 @@
       "count": 33
     },
     {
-      "countryId": "FLK",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
       "countryId": "FRO",
       "metricId": "forest_co2_net",
       "minYear": 1990,
@@ -6715,13 +6708,6 @@
     },
     {
       "countryId": "GHA",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
-      "countryId": "GIB",
       "metricId": "forest_co2_net",
       "minYear": 1990,
       "maxYear": 2025,
@@ -7092,13 +7078,6 @@
       "count": 36
     },
     {
-      "countryId": "MCO",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
       "countryId": "MNG",
       "metricId": "forest_co2_net",
       "minYear": 1990,
@@ -7148,13 +7127,6 @@
       "count": 36
     },
     {
-      "countryId": "NRU",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
       "countryId": "NPL",
       "metricId": "forest_co2_net",
       "minYear": 1990,
@@ -7186,8 +7158,8 @@
       "countryId": "NIC",
       "metricId": "forest_co2_net",
       "minYear": 1990,
-      "maxYear": 2023,
-      "count": 34
+      "maxYear": 2022,
+      "count": 33
     },
     {
       "countryId": "NER",
@@ -7554,13 +7526,6 @@
       "count": 36
     },
     {
-      "countryId": "SJM",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
       "countryId": "SWE",
       "metricId": "forest_co2_net",
       "minYear": 1990,
@@ -7604,13 +7569,6 @@
     },
     {
       "countryId": "TGO",
-      "metricId": "forest_co2_net",
-      "minYear": 1990,
-      "maxYear": 2025,
-      "count": 36
-    },
-    {
-      "countryId": "TKL",
       "metricId": "forest_co2_net",
       "minYear": 1990,
       "maxYear": 2025,
